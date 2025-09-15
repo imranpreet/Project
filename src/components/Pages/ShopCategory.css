@@ -1,0 +1,162 @@
+.shop-category {
+  width: 100%;
+  padding: 0; /* remove padding for full banner */
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Fullscreen Video */
+.shopcategory-video {
+  width: 100%;
+  height: 80vh;          /* thoda chhota kar diya */
+  object-fit: contain;   /* pura video visible hoga */
+  background: black;     /* extra area me black background */
+  display: block;
+  margin: 0 auto;
+  border-radius: 0;
+}
+
+
+/* Index + Sort section (below banner) */
+.shopcategory-indexSort {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 40px 8%; /* spacing below video */
+}
+
+.shopcategory-indexSort p {
+  font-size: 16px;
+  color: #444;
+}
+
+/* Sort button */
+.shopcategory-sort {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  color: #333;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fafafa;
+  transition: all 0.2s ease-in-out;
+}
+
+.shopcategory-sort:hover {
+  background: #f1f1f1;
+}
+
+/* Products Grid */
+
+.shopcategory-products {
+  display: flex;
+  flex-wrap: wrap;       /* allows multiple rows */
+  gap: 20px;             /* ✅ spacing between cards */
+  justify-content: center;
+  padding: 20px;
+}
+
+
+/* Load More button */
+.shopcategory-loadmore {
+  margin: 40px auto;
+  width: fit-content;
+  padding: 12px 24px;
+  border-radius: 25px;
+  border: 1px solid #333;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  background: white;
+  transition: 0.3s ease;
+}
+
+.shopcategory-loadmore:hover {
+  background: #333;
+  color: #fff;
+}
+.video-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  background: white;
+}
+
+.center-video {
+  flex: 2;                /* video ko bada rakhega */
+  max-height: 80vh;       /* ladki puri dikh sake */
+  object-fit: contain;
+}
+
+.side-img {
+  flex: 1;                /* dono side images */
+  max-height: 80vh;
+  object-fit: cover;
+}
+.shopcategory-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.center-video {
+  flex: 2;                 /* video takes more space */
+  max-height: 80vh;        /* show girl fully */
+  object-fit: contain;
+}
+
+.side-img {
+  flex: 1;                 /* images on side */
+  max-height: 80vh;
+  object-fit: cover;
+}
+.center-video {
+  width: 500px; /* default width for women */
+  height: auto;
+}
+
+/* Increase width only for men */
+.center-video.men-video {
+  width: 700px; /* adjust as needed */
+}
+/* Kids background video full width */
+/* Kids background video full width but fully visible */
+.kids-video-bg {
+  width: 100%;
+  height: 70vh;
+  object-fit: cover;        /* cover rakho taaki fullscreen feel aaye */
+  object-position: center top; /* video ko thoda neeche shift karne ke liye */
+  border-radius: 10px;
+}
+
+/* For kids category, make hero section behave like background */
+.shop-category.kids-bg .shopcategory-hero {
+  position: relative;
+  width: 100%;
+  height: 70vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000; /* so that black padding blends with video */
+}
+
+
+
+.shop-category.kids-bg .shopcategory-hero video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+

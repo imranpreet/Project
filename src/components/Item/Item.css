@@ -1,0 +1,61 @@
+.item {
+  background: #fff;
+  border: 2px solid #000;
+  border-radius: 12px;
+  width: 250px;
+  padding: 18px;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  /* remove margin here → gap will handle spacing */
+}
+
+
+.item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  border-color: #333; /* Slightly softer black on hover */
+}
+
+/* Image wrapper for hover zoom */
+.item-image-wrapper {
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.item-image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.item:hover .item-image {
+  transform: scale(1.08);
+}
+
+/* Product Name */
+.item-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111;
+  margin: 12px 0;
+}
+
+/* Prices */
+.item-prices {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  font-size: 15px;
+}
+
+.item-price-new {
+  color: #2ecc71; /* Shopify green */
+  font-weight: 700;
+}
+
+.item-price-old {
+  color: #999;
+  text-decoration: line-through;
+}
